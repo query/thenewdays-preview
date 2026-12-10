@@ -3,7 +3,7 @@ All but `date`, `venue`, and `location` are optional.
 
 | Name | Description |
 | --- | --- |
-| `date` | Show date in ISO 8601 format. |
+| `date` | Show date in ISO 8601 format, if not [specified in the filename](https://jekyllrb.com/docs/posts/#creating-posts). |
 | `show_url` | URL of the venue schedule page, Instagram post, etc. for this specific show. |
 | `venue` | Venue name. |
 | `venue_url` | URL of the venue's Web site, Instagram, etc. |
