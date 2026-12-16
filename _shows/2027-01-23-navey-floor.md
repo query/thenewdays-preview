@@ -5,6 +5,7 @@ venue_url: 'https://navey-floor.com/'
 location:
   en: Akasaka
   ja: 赤坂
+event_name: 'Low Light -Deluxe Edition-'
 times:
   open: '13:15'
   start: '13:30'
