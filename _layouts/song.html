@@ -36,7 +36,7 @@ layout: default
 <img id="song-cover" src="cover.jpg" width="300" height="300" alt="">
 </header>
 {% if page.youtube -%}
-{% include youtube.html v=page.youtube.v aspect_ratio=page.youtube.aspect_ratio %}
+{% include youtube.html v=page.youtube.v aspect_ratio=page.youtube.aspect_ratio title=page.title %}
 {%- endif %}
 {% if page.description -%}
 <section id="song-description">
