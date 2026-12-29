@@ -15,10 +15,10 @@
 <span id="site-nav-label" class="visually-hidden">{% include bitext.html en='Primary' ja='メイン' %}</span>
 <ul>
 {% for section in site.data.navigation -%}
-<li><a
-    {%- if page.section == section.id %} class="current"{% endif -%}
-    {%- assign root = section.id | append: '/index.html' -%}
-    {%- if page.path != root %} href="{{ section.id | append: '/' | relative_url | escape }}"{% endif -%}
+{%- assign root = section.id | append: '/index.html' -%}
+<li><a href="{{ section.id | append: '/' | relative_url | escape }}"
+    {%- if page.path == root %} aria-current="page"
+    {%- elsif page.section == section.id %} class="current"{% endif -%}
 >{{ section.title | escape }}</a></li>
 {% endfor -%}
 </ul>

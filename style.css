@@ -241,8 +241,6 @@ a.capsule {
 }
 
 #site-nav {
-    cursor: default;
-
     ul {
         display: flex;
         flex-direction: row;
@@ -272,19 +270,19 @@ a.capsule {
             text-align: center;
         }
 
-        &.current::after {
-            color: var(--figure) !important;
+        &:is([aria-current='page'], .current) {
+            font-weight: bold;
+
+            &::after {
+                color: var(--figure);
+            }
         }
 
-        &:hover, &:active, &:focus {
+        &:not([aria-current='page'], .current):where(:hover, :active, :focus) {
             &::after {
                 color: light-dark(#ccc, #888);
             }
         }
-    }
-
-    li .current {
-        font-weight: bold;
     }
 }
 
