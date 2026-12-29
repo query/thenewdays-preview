@@ -6,7 +6,7 @@ layout: default
 <dl id="song-metadata">
 {% if page.date -%}
 <div>
-<dt id="song-release-label">{% include bitext.html en='Released' ja='リリース' %}</dt>
+<dt id="song-release-label" class="visually-hidden">{% include bitext.html en='Released' ja='リリース' %}</dt>
 <dd><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y/%-m/%-e' }}</time></dd>
 </div>
 {%- endif %}
@@ -19,7 +19,7 @@ layout: default
 </dl>
 {% if page.streaming -%}
 <nav id="song-streaming">
-<h3 id="song-streaming-heading">Listen on</h3>
+<h3 id="song-streaming-heading" class="visually-hidden">Listen on</h3>
 <ul class="service-icons">
 {% if page.streaming.apple_music -%}
 <li><a href="https://music.apple.com/jp/song/{{ page.streaming.apple_music | escape }}"><img src="{{ 'icons/apple-music.svg' | relative_url | escape }}" alt="Apple Music"></a></li>

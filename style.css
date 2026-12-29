@@ -72,6 +72,18 @@ iframe {
     color: #888;
 }
 
+.visually-hidden:where(:not(:focus-within, :active)) {
+    position: absolute !important;
+    clip-path: inset(50%) !important;
+    overflow: hidden !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    white-space: nowrap !important;
+}
+
 .bicolumns hr {
     width: 50%;
     margin: 0 auto;
@@ -527,10 +539,6 @@ h2#home-live-heading {
     }
 }
 
-dt#song-release-label {
-    display: none;
-}
-
 #song-streaming {
     grid-row: 3;
     align-self: end;
@@ -542,10 +550,6 @@ dt#song-release-label {
             height: 32px;
         }
     }
-}
-
-#song-streaming-heading {
-    display: none;
 }
 
 #song-cover {
