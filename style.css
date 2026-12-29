@@ -228,6 +228,18 @@ a.capsule {
 
 /* Base layout */
 
+@property --fade-start {
+    syntax: '<length>';
+    inherits: false;
+    initial-value: 0px;
+}
+
+@property --fade-end {
+    syntax: '<length>';
+    inherits: false;
+    initial-value: 0px;
+}
+
 #site-header {
     font-family: 'Barlow Condensed', sans-serif;
     font-size-adjust: 0.506;
@@ -251,6 +263,7 @@ a.capsule {
 
 #site-title {
     position: relative;
+    flex: none;
     text-indent: -999em;
     width: 3.271em;
     height: 3em;
@@ -277,17 +290,42 @@ a.capsule {
 }
 
 #site-nav {
+    min-inline-size: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    --fade-size: 1.5em;
+    scroll-padding-inline: var(--fade-size);
+    --fade-dir: right;
+    --fade-start-pos: 0;
+    --fade-end-pos: 100%;
+    mask:
+        linear-gradient(black, black) no-clip subtract,
+        linear-gradient(to var(--fade-dir), black, transparent) var(--fade-start-pos) 0 / var(--fade-start) 100% no-repeat no-clip,
+        linear-gradient(to var(--fade-dir), transparent, black) var(--fade-end-pos) 0 / var(--fade-end) 100% no-repeat no-clip;
+    animation: reveal-fade-start linear both, hide-fade-end linear both;
+    animation-timeline: scroll(self inline);
+    animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+
+    &:dir(rtl) {
+        --fade-dir: left;
+        --fade-start-pos: 100%;
+        --fade-end-pos: 0;
+    }
+
     ul {
         display: flex;
         flex-direction: row;
-        flex-wrap: wrap;
-        margin: 1em;
+        flex-wrap: nowrap;
+        padding: 1em;
         gap: 1em;
+        inline-size: max-content;
     }
 
     li {
         list-style: none;
         text-transform: uppercase;
+        white-space: nowrap;
     }
 
     a {
@@ -323,6 +361,18 @@ a.capsule {
                 color: light-dark(#767676, #999);
             }
         }
+    }
+}
+
+@keyframes reveal-fade-start {
+    to {
+        --fade-start: var(--fade-size);
+    }
+}
+
+@keyframes hide-fade-end {
+    from {
+        --fade-end: var(--fade-size);
     }
 }
 
