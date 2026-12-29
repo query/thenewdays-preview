@@ -13,7 +13,7 @@ layout: default
 {% if page.composer -%}
 <div>
 <dt>{% include bitext.html en='Music' ja='作曲' %}</dt>
-<dd>{{ page.composer }}</dd>
+<dd>{{ page.composer | escape }}</dd>
 </div>
 {%- endif %}
 </dl>

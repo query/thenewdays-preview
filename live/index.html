@@ -7,27 +7,27 @@ section: live
 <p>No upcoming shows.</p>
 {%- else -%}
 {%- for show in site.shows -%}
-<article class="show" id="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug }}">
+<article class="show" id="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug | escape }}">
 {% include show/header.html show=show heading='h2' show_event_name=true %}
 {% if show.times or show.tickets -%}
 <div class="show-numbers">
 {% if show.times -%}
 <section class="show-times">
-<h3 id="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug }}-times">{% include bitext.html en='Times' ja='時間' %}</h3>
-<table aria-labelledby="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug }}-times">
+<h3 id="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug | escape }}-times">{% include bitext.html en='Times' ja='時間' %}</h3>
+<table aria-labelledby="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug | escape }}-times">
 <tbody>
 <tr>
 <th scope="row">Open</th>
-<td>{{ show.times.open }}</td>
+<td>{{ show.times.open | escape }}</td>
 </tr>
 <tr>
 <th scope="row">Start</th>
-<td>{{ show.times.start }}</td>
+<td>{{ show.times.start | escape }}</td>
 </tr>
 {%- if show.times.stage -%}
 <tr>
 <th scope="row">The New Days</th>
-<td>{{ show.times.stage }}</td>
+<td>{{ show.times.stage | escape }}</td>
 </tr>
 {%- endif %}
 </tbody>
@@ -36,13 +36,13 @@ section: live
 {%- endif -%}
 {%- if show.tickets %}
 <section class="show-tickets">
-<h3 id="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug }}-tickets">{% include bitext.html en='Tickets' ja='チケット' %}</h3>
-<table aria-labelledby="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug }}-tickets">
+<h3 id="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug | escape }}-tickets">{% include bitext.html en='Tickets' ja='チケット' %}</h3>
+<table aria-labelledby="show-{{ show.date | date: '%Y-%m-%d' }}-{{ show.slug | escape }}-tickets">
 <tbody>
 {% for type in show.tickets -%}
 <tr>
 <th scope="row">{% include bitext.html en=type.en ja=type.ja %}</th>
-<td>{{ type.price }}</td>
+<td>{{ type.price | escape }}</td>
 </tr>
 {% endfor -%}
 </tbody>
@@ -64,16 +64,16 @@ section: live
 <ul class="capsule-list" role="list">
 <li class="wide">
 {% if show.tickets_url -%}
-<a class="capsule" href="{{ show.tickets_url }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' new_tab=true %}<span class="visually-hidden"> — {{ show.venue | escape }}</span></a>
+<a class="capsule" href="{{ show.tickets_url | escape }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' new_tab=true %}<span class="visually-hidden"> — {{ show.venue | escape }}</span></a>
 {%- else -%}
 <a class="capsule secondary" href="{{ site.baseurl | escape }}{% link bio/index.html %}">{% include bitext.html en='Tickets by DM' ja='DMでチケット予約' %}<span class="visually-hidden"> — {{ show.venue | escape }}</span></a>
 {%- endif %}
 </li>
 {% if show.show_url -%}
-<li><a class="capsule" href="{{ show.show_url }}" rel="external" target="_blank">{% include bitext.html en='Venue show page' ja='会場の公演ページ' new_tab=true %}<span class="visually-hidden"> — {{ show.venue | escape }}</span></a></li>
+<li><a class="capsule" href="{{ show.show_url | escape }}" rel="external" target="_blank">{% include bitext.html en='Venue show page' ja='会場の公演ページ' new_tab=true %}<span class="visually-hidden"> — {{ show.venue | escape }}</span></a></li>
 {%- endif %}
 {% if show.venue_url -%}
-<li{% unless show.show_url %} class="wide"{% endunless %}><a class="capsule secondary" href="{{ show.venue_url }}" rel="external" target="_blank">{% include bitext.html en='Venue home page' ja='会場のホームページ' new_tab=true %}<span class="visually-hidden"> — {{ show.venue | escape }}</span></a></li>
+<li{% unless show.show_url %} class="wide"{% endunless %}><a class="capsule secondary" href="{{ show.venue_url | escape }}" rel="external" target="_blank">{% include bitext.html en='Venue home page' ja='会場のホームページ' new_tab=true %}<span class="visually-hidden"> — {{ show.venue | escape }}</span></a></li>
 {%- endif %}
 </ul>
 </article>

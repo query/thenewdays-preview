@@ -38,11 +38,11 @@ layout: null
 {% include show/header.html show=next_show heading='h3' %}
 <ul class="capsule-list" role="list">
 {% if next_show.tickets_url -%}
-<li><a class="capsule" href="{{ next_show.tickets_url }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' new_tab=true %}</a></li>
+<li><a class="capsule" href="{{ next_show.tickets_url | escape }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' new_tab=true %}</a></li>
 {%- else -%}
 <li><a class="capsule secondary" href="{{ site.baseurl | escape }}{% link bio/index.html %}">{% include bitext.html en='Tickets by DM' ja='DMでチケット予約' %}</a></li>
 {%- endif %}
-<li><a class="capsule" href="{{ site.baseurl | escape }}{% link live/index.html %}#show-{{ next_show.date | date: '%Y-%m-%d' }}-{{ next_show.slug }}">{% include bitext.html en='Details' ja='詳細' %}<span class="visually-hidden"> — {{ next_show.venue | escape }}</span></a></li>
+<li><a class="capsule" href="{{ site.baseurl | escape }}{% link live/index.html %}#show-{{ next_show.date | date: '%Y-%m-%d' }}-{{ next_show.slug | escape }}">{% include bitext.html en='Details' ja='詳細' %}<span class="visually-hidden"> — {{ next_show.venue | escape }}</span></a></li>
 {% if site.shows.size > 1 -%}
 <li class="wide"><a id="more-shows" class="capsule secondary" href="{{ site.baseurl | escape }}{% link live/index.html %}">{% include bitext.html en='More shows' ja='もっと先のライブ' %}</a></li>
 {% endif -%}
