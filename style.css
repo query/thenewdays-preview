@@ -175,7 +175,7 @@ a.capsule {
         list-style: none;
     }
 
-    a, img {
+    a, picture, img {
         display: block;
     }
 
