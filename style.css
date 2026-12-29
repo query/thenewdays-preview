@@ -51,6 +51,7 @@ h1, h2, h3 {
     font-family: var(--sans-serif);
     font-size-adjust: var(--sans-serif-size-adjust);
     line-height: 1.2;
+    text-wrap: balance;
 }
 
 h1, h2 {
@@ -63,6 +64,7 @@ h3 {
 
 p {
     margin: 1em 0;
+    text-wrap: pretty;
 }
 
 a:link, a:visited {
@@ -587,7 +589,6 @@ h2#home-live-heading {
 #song-title {
     grid-row: 1;
     grid-column: 1 / -1;
-    text-wrap: balance;
 }
 
 #song-metadata {
@@ -641,6 +642,7 @@ h2#home-live-heading {
 
     p {
         text-indent: 2em each-line hanging;
+        text-wrap: wrap;
     }
 }
 
