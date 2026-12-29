@@ -12,7 +12,7 @@ lyrics:
     Looking for the ones who crossed the line
 
     Just trying removing the blues\
-    Watching the world passing by
+    Watching the world passing by\
     In the dark quietly\
     Planning our escape
 
