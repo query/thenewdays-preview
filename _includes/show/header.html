@@ -8,4 +8,7 @@
 </time>
 <{{ include.heading | default: 'h2' }} class="show-venue">{{ include.show.venue | escape }}</{{ include.heading | default: 'h2' }}>
 <div class="show-location">{% include bitext.html en=include.show.location.en ja=include.show.location.ja %}</div>
+{% if include.show_event_name and include.show.event_name -%}
+<div class="show-event-name">{{ include.show.event_name | escape }}</div>
+{%- endif %}
 </header>

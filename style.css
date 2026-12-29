@@ -442,14 +442,16 @@ h2#home-live-heading {
     }
 }
 
+.show .show-header {
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid light-dark(#ddd, #444);
+}
+
 .show-event-name {
     font-style: italic;
     color: #888;
-}
-
-.show-numbers {
-    margin-top: 0.25rem;
-    border-top: 1px solid light-dark(#ddd, #444);
+    grid-column: 1 / -1;
+    line-height: 1.5;
 }
 
 .show-other-artists {

@@ -8,10 +8,8 @@ section: live
 {%- else -%}
 {%- for show in site.shows -%}
 <article class="show">
-{% include show/header.html show=show heading='h2' %}
-{% if show.event_name -%}
-<div class="show-event-name">{{ show.event_name }}</div>
-{%- endif -%}
+{% include show/header.html show=show heading='h2' show_event_name=true %}
+{% if show.times or show.tickets -%}
 <div class="show-numbers">
 {% if show.times -%}
 <section class="show-times">
@@ -48,6 +46,7 @@ section: live
 </section>
 {% endif -%}
 </div>
+{%- endif %}
 {%- if show.other_artists %}
 <section class="show-other-artists">
 <h3>{% include bitext.html en='With' ja='共演' %}</h3>
