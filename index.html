@@ -34,7 +34,7 @@ layout: null
 {% include show/header.html show=next_show heading='h3' %}
 <ul class="capsule-list">
 {% if next_show.tickets_url -%}
-<li><a class="capsule" href="{{ next_show.tickets_url }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' %}</a></li>
+<li><a class="capsule" href="{{ next_show.tickets_url }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' new_tab=true %}</a></li>
 {%- else -%}
 <li><a class="capsule secondary" href="{{ site.baseurl | escape }}{% link bio/index.html %}">{% include bitext.html en='Tickets by DM' ja='DMでチケット予約' %}</a></li>
 {%- endif %}

@@ -1,1 +1,1 @@
-{{ include.en }}<span class="bitext-separator">・</span><span lang="ja">{{ include.ja }}</span>{{ -}}
+{{ include.en }}{% if include.new_tab %}<span class="visually-hidden"> (opens in a new tab)</span>{% endif %}<span class="bitext-separator" aria-hidden="true">・</span><span lang="ja">{{ include.ja }}{% if include.new_tab %}<span class="visually-hidden">（新しいタブで開く）</span>{% endif %}</span>{{ -}}

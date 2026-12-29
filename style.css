@@ -140,6 +140,7 @@ a.capsule {
 
         &::after {
             content: '\f08e';
+            content: '\f08e' / '';
             font: 900 100% 'Font Awesome 7 Free';
             flex-grow: 1;
             text-align: right;
@@ -260,6 +261,7 @@ a.capsule {
 
         &::after {
             content: '\f0d7';
+            content: '\f0d7' / '';
             font: 900 0.75rem 'Font Awesome 7 Free';
             color: transparent;
             display: block;
@@ -411,6 +413,7 @@ h2#home-live-heading {
 
         &::after {
             content: '\f0da';
+            content: '\f0da' / '';
             font: 900 75% 'Font Awesome 7 Free';
             color: #888;
             display: inline-block;
@@ -479,6 +482,7 @@ h2#home-live-heading {
 
         &:not(:last-child)::after {
             content: '・';
+            content: '・' / '';
             color: #888;
         }
     }
