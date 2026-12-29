@@ -12,6 +12,7 @@
 }
 
 :root {
+    color-scheme: light dark;
     font: 125%/1.5 'EB Garamond', serif;
 
     --base-figure: light-dark(#000, #fff);
@@ -22,6 +23,7 @@
     --figure: var(--base-figure);
     --ground: var(--base-ground);
     --active: var(--active-ground);
+    --muted: light-dark(#666, #999);
 
     background: var(--ground);
     color: var(--figure);
@@ -70,7 +72,7 @@ iframe {
 }
 
 .bitext-separator {
-    color: #888;
+    color: var(--muted);
 }
 
 .visually-hidden:where(:not(:focus-within, :active)) {
@@ -129,7 +131,7 @@ a.capsule {
     color: var(--ground);
 
     &.secondary {
-        border: 1px solid #888;
+        border: 1px solid var(--muted);
         background: unset;
         color: unset;
     }
@@ -282,7 +284,7 @@ a.capsule {
 
         &:not([aria-current='page'], .current):where(:hover, :active, :focus) {
             &::after {
-                color: light-dark(#ccc, #888);
+                color: light-dark(#767676, #999);
             }
         }
     }
@@ -377,6 +379,7 @@ main {
     --figure: var(--base-ground);
     --ground: var(--base-figure);
     --active: var(--active-figure);
+    --muted: light-dark(#999, #666);
 
     background: var(--ground);
     color: var(--figure);
@@ -409,13 +412,13 @@ h2#home-live-heading {
     margin: 1rem;
 
     a {
-        text-decoration-color: #888;
+        text-decoration-color: var(--muted);
 
         &::after {
             content: '\f0da';
             content: '\f0da' / '';
             font: 900 75% 'Font Awesome 7 Free';
-            color: #888;
+            color: var(--muted);
             display: inline-block;
             vertical-align: 5%;
             padding-left: 0.35rem;
@@ -465,7 +468,7 @@ h2#home-live-heading {
 
 .show-event-name {
     font-style: italic;
-    color: #888;
+    color: var(--muted);
     grid-column: 1 / -1;
     line-height: 1.5;
 }
@@ -483,7 +486,7 @@ h2#home-live-heading {
         &:not(:last-child)::after {
             content: '・';
             content: '・' / '';
-            color: #888;
+            color: var(--muted);
         }
     }
 }
@@ -545,7 +548,7 @@ h2#home-live-heading {
 #song-metadata {
     grid-row: 2;
     font-family: var(--sans-serif);
-    color: #888;
+    color: var(--muted);
 
     dt, dd {
         display: inline;
