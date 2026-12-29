@@ -2,12 +2,13 @@
 title: Live
 section: live
 ---
+<h1 class="visually-hidden">Live</h1>
 {%- if site.shows.size == 0 -%}
 <p>No upcoming shows.</p>
 {%- else -%}
 {%- for show in site.shows -%}
 <article class="show">
-{% include show/header.html show=show %}
+{% include show/header.html show=show heading='h2' %}
 {% if show.event_name -%}
 <div class="show-event-name">{{ show.event_name }}</div>
 {%- endif -%}

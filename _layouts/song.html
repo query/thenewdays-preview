@@ -2,7 +2,7 @@
 layout: default
 ---
 <header id="song-info">
-<h2 id="song-title">{{ page.title | escape }}</h2>
+<h1 id="song-title">{{ page.title | escape }}</h1>
 <dl id="song-metadata">
 {% if page.date -%}
 <div>
@@ -19,7 +19,7 @@ layout: default
 </dl>
 {% if page.streaming -%}
 <nav id="song-streaming" aria-labelledby="song-streaming-heading">
-<h3 id="song-streaming-heading" class="visually-hidden">Listen on</h3>
+<h2 id="song-streaming-heading" class="visually-hidden">Listen on</h2>
 <ul class="service-icons">
 {% if page.streaming.apple_music -%}
 <li><a href="https://music.apple.com/jp/song/{{ page.streaming.apple_music | escape }}"><img src="{{ 'icons/apple-music.svg' | relative_url | escape }}" alt="Apple Music"></a></li>
@@ -48,13 +48,13 @@ layout: default
 <div id="song-lyrics" class="bicolumns">
 {% if page.lyrics.en -%}
 <section>
-<h3>Lyrics</h3>
+<h2>Lyrics</h2>
 {{ page.lyrics.en | markdownify }}
 </section>
 {%- endif %}
 {% if page.lyrics.ja -%}
 <section lang="ja">
-<h3>歌詞の和訳</h3>
+<h2>歌詞の和訳</h2>
 {{ page.lyrics.ja | markdownify }}
 </section>
 {%- endif %}

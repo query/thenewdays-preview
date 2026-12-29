@@ -6,6 +6,6 @@
 <strong>{{ include.show.date | date: '%-m/%-e' }}</strong>
 <span class="weekday"><span class="weekday-parenthesis">(</span>{% include bitext.html en=en ja=ja %}<span class="weekday-parenthesis">)</span></span>
 </time>
-<div class="show-venue">{{ include.show.venue | escape }}</div>
+<{{ include.heading | default: 'h2' }} class="show-venue">{{ include.show.venue | escape }}</{{ include.heading | default: 'h2' }}>
 <div class="show-location">{% include bitext.html en=include.show.location.en ja=include.show.location.ja %}</div>
 </header>

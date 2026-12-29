@@ -40,12 +40,12 @@ body {
     font-variant-east-asian: proportional-width;
 }
 
-h2, h3 {
+h1, h2, h3 {
     font-family: var(--sans-serif);
     line-height: 1.2;
 }
 
-h2 {
+h1, h2 {
     font-size: 1.5rem;
 }
 
@@ -313,6 +313,7 @@ main {
 }
 
 .show-venue {
+    font-family: inherit;
     font-size: 1.25rem;
     font-weight: bold;
     grid-row: 1;
@@ -561,7 +562,8 @@ h2#home-live-heading {
 }
 
 #song-lyrics {
-    h3 {
+    h2 {
+        font-size: 1.25rem;
         margin: 1rem 0;
     }
 

@@ -31,7 +31,7 @@ layout: null
 <section id="home-live">
 <h2 id="home-live-heading"><a href="{{ site.baseurl | escape }}{% link live/index.html %}">Live</a></h2>
 <article id="home-next-show">
-{% include show/header.html show=next_show %}
+{% include show/header.html show=next_show heading='h3' %}
 <ul class="capsule-list">
 {% if next_show.tickets_url -%}
 <li><a class="capsule" href="{{ next_show.tickets_url }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' %}</a></li>
