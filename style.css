@@ -76,6 +76,7 @@ a:link, a:visited {
 }
 
 iframe {
+    display: block;
     width: 100%;
     height: auto;
     border: none;
@@ -442,6 +443,10 @@ h2#home-live-heading {
 
 #home-video {
     margin: 1em;
+
+    iframe {
+        margin-bottom: 0.5em;
+    }
 }
 
 #home-bio {
