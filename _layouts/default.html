@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="{{ 'style.css' | relative_url | escape }}">
 </head>
 <body>
+<a class="skip-link visually-hidden" href="#main">{% include bitext.html en='Skip to main content' ja='メインコンテンツへスキップ' %}</a>
 <header id="site-header">
 <div id="site-title"><a href="{{ '/' | relative_url | escape }}">The New Days</a></div>
 <nav id="site-nav" aria-labelledby="site-nav-label">
@@ -23,7 +24,7 @@
 </ul>
 </nav>
 </header>
-<main>
+<main id="main">
 {{ content -}}
 </main>
 </body>

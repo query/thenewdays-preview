@@ -29,6 +29,7 @@
     --sans-serif: 'Libre Franklin', sans-serif;
 
     -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -82,6 +83,20 @@ iframe {
     padding: 0 !important;
     border: 0 !important;
     white-space: nowrap !important;
+}
+
+.skip-link:where(:focus, :focus-visible) {
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 200;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.25rem;
+    --muted: light-dark(#999, #666);
+    background: var(--figure);
+    color: var(--ground);
+    font: 0.75rem var(--sans-serif);
+    text-decoration: none;
 }
 
 .bicolumns hr {
