@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@600&family=Barlow+Condensed:wght@400;700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900');
-
 @font-face {
     font-family: 'Font Awesome 7 Free';
     font-weight: 900;
@@ -14,6 +12,7 @@
 :root {
     color-scheme: light dark;
     font: 125%/1.5 'EB Garamond', serif;
+    font-size-adjust: 0.4;
 
     --base-figure: light-dark(#000, #fff);
     --base-ground: light-dark(#fff, #222);
@@ -29,6 +28,7 @@
     color: var(--figure);
 
     --sans-serif: 'Libre Franklin', sans-serif;
+    --sans-serif-size-adjust: 0.53;
 
     -webkit-text-size-adjust: 100%;
     scroll-padding-top: 5.5rem;
@@ -40,12 +40,14 @@ body {
     overflow-wrap: break-word;
 }
 
-[lang='ja'] {
+:lang(ja) {
     font-variant-east-asian: proportional-width;
+    font-size-adjust: none;
 }
 
 h1, h2, h3 {
     font-family: var(--sans-serif);
+    font-size-adjust: var(--sans-serif-size-adjust);
     line-height: 1.2;
 }
 
@@ -79,6 +81,7 @@ iframe {
 
 .bitext-separator {
     color: var(--muted);
+    font-size-adjust: none;
 }
 
 .visually-hidden:where(:not(:focus-within, :active)) {
@@ -104,6 +107,7 @@ iframe {
     background: var(--figure);
     color: var(--ground);
     font: 0.75rem var(--sans-serif);
+    font-size-adjust: var(--sans-serif-size-adjust);
     text-decoration: none;
 }
 
@@ -128,6 +132,7 @@ iframe {
 
 a.capsule {
     font: 0.75rem var(--sans-serif);
+    font-size-adjust: var(--sans-serif-size-adjust);
     display: block;
     text-decoration: none;
     border-radius: 0.5rem;
@@ -204,6 +209,7 @@ a.capsule {
 
 #site-header {
     font-family: 'Barlow Condensed', sans-serif;
+    font-size-adjust: 0.506;
     line-height: 1;
     display: flex;
     flex-direction: row;
@@ -325,6 +331,7 @@ main {
 .show-date {
     display: contents;
     font: 1.5rem var(--sans-serif);
+    font-size-adjust: var(--sans-serif-size-adjust);
 }
 
 .weekday {
@@ -339,6 +346,7 @@ main {
 
 .show-venue {
     font-family: inherit;
+    font-size-adjust: inherit;
     font-size: 1.25rem;
     font-weight: bold;
     grid-row: 1;
@@ -354,6 +362,7 @@ main {
 
 #home h2 {
     font: normal 1.5rem 'Barlow Condensed', sans-serif;
+    font-size-adjust: 0.506;
     margin: 0.5rem 0;
     text-transform: uppercase;
 }
@@ -399,6 +408,7 @@ main {
 h2#home-live-heading {
     display: inline-block;
     font: 600 1.5rem/0.875 Barlow, sans-serif;
+    font-size-adjust: 0.511;
     text-transform: uppercase;
     margin: 0 0 0.5rem;
 
@@ -495,6 +505,7 @@ h2#home-live-heading {
             content: '・';
             content: '・' / '';
             color: var(--muted);
+            font-size-adjust: none;
         }
     }
 }
@@ -517,6 +528,7 @@ h2#home-live-heading {
     justify-content: space-between;
     line-height: 1.2;
     font-family: var(--sans-serif);
+    font-size-adjust: var(--sans-serif-size-adjust);
 }
 
 .song-list-item {
@@ -556,6 +568,7 @@ h2#home-live-heading {
 #song-metadata {
     grid-row: 2;
     font-family: var(--sans-serif);
+    font-size-adjust: var(--sans-serif-size-adjust);
     color: var(--muted);
 
     dt, dd {
@@ -638,6 +651,7 @@ h2#home-live-heading {
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     font-family: var(--sans-serif);
+    font-size-adjust: var(--sans-serif-size-adjust);
     align-items: baseline;
 
     div {
