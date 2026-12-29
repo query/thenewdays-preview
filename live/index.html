@@ -57,8 +57,7 @@ section: live
 </ul>
 </section>
 {% endif -%}
-<nav class="capsule-list">
-<ul>
+<ul class="capsule-list">
 <li class="wide">
 {% if show.tickets_url -%}
 <a class="capsule" href="{{ show.tickets_url }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' %}</a>
@@ -73,7 +72,6 @@ section: live
 <li{% unless show.show_url %} class="wide"{% endunless %}><a class="capsule secondary" href="{{ show.venue_url }}" rel="external" target="_blank">{% include bitext.html en='Venue home page' ja='会場のホームページ' %}</a></li>
 {%- endif %}
 </ul>
-</nav>
 </article>
 {% endfor -%}
 {%- endif -%}

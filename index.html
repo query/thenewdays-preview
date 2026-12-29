@@ -11,9 +11,10 @@ layout: null
 <link rel="stylesheet" href="{{ 'style.css' | relative_url | escape }}">
 </head>
 <body id="home">
+<header>
 <h1 id="home-logo">The New Days</h1>
 
-<nav id="home-follow">
+<nav id="home-follow" aria-labelledby="home-follow-heading">
 <h2 id="home-follow-heading">Follow on</h2>
 <ul class="service-icons">
 <li><a href="https://instagram.com/the.new.days"><img src="icons/instagram.png" alt="Instagram"></a></li>
@@ -22,15 +23,16 @@ layout: null
 <li><a href="https://music.apple.com/jp/artist/the-new-days/1783763405"><img src="icons/apple-music.svg" alt="Apple Music"></a></li>
 </ul>
 </nav>
+</header>
 
+<main>
 {% if site.shows.size > 0 -%}
 {%- assign next_show = site.shows | first -%}
 <section id="home-live">
 <h2 id="home-live-heading"><a href="{{ site.baseurl | escape }}{% link live/index.html %}">Live</a></h2>
 <article id="home-next-show">
 {% include show/header.html show=next_show %}
-<nav class="capsule-list">
-<ul>
+<ul class="capsule-list">
 {% if next_show.tickets_url -%}
 <li><a class="capsule" href="{{ next_show.tickets_url }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' %}</a></li>
 {%- else -%}
@@ -41,7 +43,6 @@ layout: null
 <li class="wide"><a id="more-shows" class="capsule secondary" href="{{ site.baseurl | escape }}{% link live/index.html %}">{% include bitext.html en='More shows' ja='もっと先のライブ' %}</a></li>
 {% endif -%}
 </ul>
-</nav>
 </article>
 </section>
 {% endif -%}
@@ -55,5 +56,6 @@ layout: null
 <section id="home-bio">
 <h2><a class="heading-link" href="{{ site.baseurl | escape }}{% link bio/index.html %}">Bio &amp; Contact</a></h2>
 </section>
+</main>
 </body>
 </html>

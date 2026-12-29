@@ -10,7 +10,8 @@
 <body>
 <header id="site-header">
 <h1 id="site-title"><a href="{{ '/' | relative_url | escape }}">The New Days</a></h1>
-<nav id="site-nav">
+<nav id="site-nav" aria-labelledby="site-nav-label">
+<span id="site-nav-label" class="visually-hidden">{% include bitext.html en='Primary' ja='メイン' %}</span>
 <ul>
 {% for section in site.data.navigation -%}
 <li><a

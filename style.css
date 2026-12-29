@@ -93,12 +93,10 @@ iframe {
 }
 
 .capsule-list {
-    ul {
-        margin-top: 0.5rem;
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 0.5rem;
-    }
+    margin-top: 0.5rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
 
     li {
         list-style: none;
@@ -170,9 +168,7 @@ a.capsule {
 
 @media (min-width: 48em) {
     .capsule-list {
-        ul {
-            grid-template-columns: repeat(2, 1fr);
-        }
+        grid-template-columns: repeat(2, 1fr);
 
         .wide {
             grid-column: 1 / -1;
@@ -279,6 +275,10 @@ a.capsule {
 
 main {
     margin: 0 1rem;
+}
+
+#home main {
+    margin: 0;
 }
 
 @media (min-width: 36em) {
@@ -423,7 +423,7 @@ h2#home-live-heading {
 .show {
     margin: 1rem 0 2rem;
 
-    section, nav {
+    section, .capsule-list {
         margin-top: 0.5rem;
     }
 
