@@ -22,13 +22,13 @@ layout: default
 <h2 id="song-streaming-heading" class="visually-hidden">Listen on</h2>
 <ul class="service-icons">
 {% if page.streaming.apple_music -%}
-<li><a href="https://music.apple.com/jp/song/{{ page.streaming.apple_music | escape }}"><img src="{{ 'icons/apple-music.svg' | relative_url | escape }}" alt="Apple Music"></a></li>
+<li><a href="https://music.apple.com/jp/song/{{ page.streaming.apple_music | escape }}"><img src="{{ 'icons/apple-music.svg' | relative_url | escape }}" width="32" height="32" alt="Apple Music"></a></li>
 {%- endif -%}
 {% if page.streaming.spotify -%}
-<li><a href="https://open.spotify.com/track/{{ page.streaming.spotify | escape }}"><img src="{{ 'icons/spotify.png' | relative_url | escape }}" alt="Spotify"></a></li>
+<li><a href="https://open.spotify.com/track/{{ page.streaming.spotify | escape }}"><img src="{{ 'icons/spotify.png' | relative_url | escape }}" width="32" height="32" alt="Spotify"></a></li>
 {%- endif -%}
 {% if page.streaming.youtube_music -%}
-<li><a href="https://music.youtube.com/watch?v={{ page.streaming.youtube_music | escape }}"><img src="{{ 'icons/youtube.svg' | relative_url | escape }}" alt="YouTube Music"></a></li>
+<li><a href="https://music.youtube.com/watch?v={{ page.streaming.youtube_music | escape }}"><img src="{{ 'icons/youtube.svg' | relative_url | escape }}" width="46" height="32" alt="YouTube Music"></a></li>
 {%- endif %}
 </ul>
 </nav>
