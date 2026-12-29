@@ -33,7 +33,7 @@ layout: default
 </ul>
 </nav>
 {%- endif %}
-<img id="song-cover" src="cover.jpg" width="300" height="300" alt="" fetchpriority="high">
+{% include song-cover.html slug=page.slug picture_id='song-cover' sizes='(min-width: 36em) 192px, 120px' fetchpriority='high' %}
 </header>
 {% if page.youtube -%}
 {% include youtube.html v=page.youtube.v aspect_ratio=page.youtube.aspect_ratio title=page.title %}

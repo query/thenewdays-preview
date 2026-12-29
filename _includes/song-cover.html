@@ -1,0 +1,20 @@
+{%- assign songs_col = site.collections | where: 'label', 'songs' | first -%}
+{%- assign path_prefix = '_songs/' | append: include.slug | append: '/' -%}
+{%- assign url_prefix = include.url_prefix | default: '' -%}
+{%- assign p_avif_300 = path_prefix | append: 'cover-300.avif' -%}
+{%- assign p_avif_600 = path_prefix | append: 'cover-600.avif' -%}
+{%- assign p_webp_300 = path_prefix | append: 'cover-300.webp' -%}
+{%- assign p_webp_600 = path_prefix | append: 'cover-600.webp' -%}
+{%- assign has_avif_300 = songs_col.files | where: 'path', p_avif_300 | first -%}
+{%- assign has_avif_600 = songs_col.files | where: 'path', p_avif_600 | first -%}
+{%- assign has_webp_300 = songs_col.files | where: 'path', p_webp_300 | first -%}
+{%- assign has_webp_600 = songs_col.files | where: 'path', p_webp_600 | first -%}
+<picture{% if include.picture_id %} id="{{ include.picture_id | escape }}"{% endif %}>
+{%- if has_avif_300 and has_avif_600 %}
+<source type="image/avif" srcset="{{ url_prefix | append: 'cover-300.avif' | escape }} 300w, {{ url_prefix | append: 'cover-600.avif' | escape }} 600w" sizes="{{ include.sizes | escape }}">
+{%- endif %}
+{%- if has_webp_300 and has_webp_600 %}
+<source type="image/webp" srcset="{{ url_prefix | append: 'cover-300.webp' | escape }} 300w, {{ url_prefix | append: 'cover-600.webp' | escape }} 600w" sizes="{{ include.sizes | escape }}">
+{%- endif %}
+<img{% if include.img_class %} class="{{ include.img_class | escape }}"{% endif %} src="{{ url_prefix | append: 'cover.jpg' | escape }}" width="300" height="300" alt=""{% if include.lazy %} loading="lazy"{% endif %}{% if include.fetchpriority %} fetchpriority="{{ include.fetchpriority | escape }}"{% endif %}>
+</picture>

@@ -610,9 +610,13 @@ h2#home-live-heading {
 #song-cover {
     grid-row: 2 / -1;
     grid-column: 2;
-    width: 100%;
-    height: auto;
-    outline: 1px solid light-dark(#ccc, #333);
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        outline: 1px solid light-dark(#ccc, #333);
+    }
 }
 
 #song-lyrics {

@@ -47,4 +47,6 @@ lyrics:
     羊飼のミーロや
 ```
 
-Add cover art as `cover.jpg` in a subdirectory named with the slug.
+Add cover art as `cover.jpg` in a subdirectory named with the slug. Optionally,
+add responsive `cover-300.avif`, `cover-600.avif`, `cover-300.webp`, and
+`cover-600.webp` variants in the same subdirectory.
