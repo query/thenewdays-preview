@@ -10,7 +10,7 @@ section: songs
 <a class="song-list-link" href="{{ song.url | relative_url | escape }}">
 {% assign cover_prefix = song.url | relative_url -%}
 {%- if forloop.index > 4 %}{% assign is_lazy = true %}{% else %}{% assign is_lazy = false %}{% endif -%}
-{% include song-cover.html slug=song.slug url_prefix=cover_prefix img_class='song-list-cover' sizes='(min-width: 36em) 168px, 140px' lazy=is_lazy %}
+{% include song-cover.html slug=song.slug url_prefix=cover_prefix img_class='song-list-cover' sizes='(min-width: 36em) 168px, (min-width: 24em) 45vw, calc(100vw - 2.5rem)' lazy=is_lazy %}
 {{ song.title | escape }}
 </a>
 </li>
