@@ -38,7 +38,7 @@ layout: null
 {%- else -%}
 <li><a class="capsule secondary" href="{{ site.baseurl | escape }}{% link bio/index.html %}">{% include bitext.html en='Tickets by DM' ja='DMでチケット予約' %}</a></li>
 {%- endif %}
-<li><a class="capsule" href="{{ site.baseurl | escape }}{% link live/index.html %}">{% include bitext.html en='Details' ja='詳細' %}</a></li>
+<li><a class="capsule" href="{{ site.baseurl | escape }}{% link live/index.html %}#show-{{ next_show.date | date: '%Y-%m-%d' }}-{{ next_show.slug }}">{% include bitext.html en='Details' ja='詳細' %}<span class="visually-hidden"> — {{ next_show.venue | escape }}</span></a></li>
 {% if site.shows.size > 1 -%}
 <li class="wide"><a id="more-shows" class="capsule secondary" href="{{ site.baseurl | escape }}{% link live/index.html %}">{% include bitext.html en='More shows' ja='もっと先のライブ' %}</a></li>
 {% endif -%}
