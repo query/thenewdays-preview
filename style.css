@@ -65,6 +65,11 @@ a:link, a:visited {
     text-decoration-thickness: from-font;
 }
 
+:where(a[href], button, [tabindex]):focus-visible {
+    outline: 2px solid var(--figure);
+    outline-offset: 2px;
+}
+
 iframe {
     width: 100%;
     height: auto;
@@ -149,7 +154,7 @@ a.capsule {
         }
     }
 
-    &:hover, &:active, &:focus {
+    &:hover, &:active, &:focus-visible {
         background: var(--active);
         color: var(--figure);
     }
@@ -231,13 +236,14 @@ a.capsule {
         background: currentcolor;
         mask: url(lockup.svg) left / auto 100% no-repeat;
         pointer-events: none;
+        forced-color-adjust: none;
     }
 
     a {
         position: absolute;
         inset: 0;
 
-        &:hover, &:active, &:focus {
+        &:hover, &:active, &:focus-visible {
             background: var(--active);
         }
     }
@@ -282,7 +288,7 @@ a.capsule {
             }
         }
 
-        &:not([aria-current='page'], .current):where(:hover, :active, :focus) {
+        &:not([aria-current='page'], .current):where(:hover, :active, :focus-visible) {
             &::after {
                 color: light-dark(#767676, #999);
             }
@@ -357,6 +363,7 @@ main {
     text-indent: -999em;
     background: currentcolor;
     mask: url(lockup.svg) left / auto 100% no-repeat;
+    forced-color-adjust: none;
 }
 
 #home-follow {
@@ -666,4 +673,18 @@ h2#home-live-heading {
     font-family: serif;
     font-variant-east-asian: unset;
     margin: 0.5rem 0 1rem;
+}
+
+@media (forced-colors: active) {
+    #site-header {
+        border-bottom: 1px solid CanvasText;
+    }
+
+    #home-live {
+        border: 1px solid CanvasText;
+    }
+
+    a.capsule:where(:hover, :active, :focus-visible) {
+        border-color: Highlight;
+    }
 }
