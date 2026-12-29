@@ -54,14 +54,14 @@ section: live
 {%- if show.other_artists %}
 <section class="show-other-artists">
 <h3>{% include bitext.html en='With' ja='共演' %}</h3>
-<ul>
+<ul role="list">
 {% for artist in show.other_artists -%}
 <li>{{ artist }}</li>
 {%- endfor %}
 </ul>
 </section>
 {% endif -%}
-<ul class="capsule-list">
+<ul class="capsule-list" role="list">
 <li class="wide">
 {% if show.tickets_url -%}
 <a class="capsule" href="{{ show.tickets_url }}" rel="external" target="_blank">{% include bitext.html en='Get tickets' ja='チケット予約' new_tab=true %}<span class="visually-hidden"> — {{ show.venue | escape }}</span></a>

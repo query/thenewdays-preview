@@ -37,6 +37,7 @@
 body {
     max-width: 36rem;
     margin: 0 auto 1rem;
+    overflow-wrap: break-word;
 }
 
 [lang='ja'] {
@@ -164,7 +165,7 @@ a.capsule {
     display: flex;
 
     li {
-        display: contents;
+        list-style: none;
     }
 
     a, img {
@@ -253,6 +254,7 @@ a.capsule {
     ul {
         display: flex;
         flex-direction: row;
+        flex-wrap: wrap;
         margin: 1rem;
         gap: 1rem;
     }
@@ -488,7 +490,6 @@ h2#home-live-heading {
     li {
         list-style: none;
         display: inline;
-        white-space: nowrap;
 
         &:not(:last-child)::after {
             content: '・';
@@ -686,5 +687,33 @@ h2#home-live-heading {
 
     a.capsule:where(:hover, :active, :focus-visible) {
         border-color: Highlight;
+    }
+}
+
+@media (pointer: coarse) {
+    a.capsule, a.capsule[target='_blank'] {
+        min-block-size: 44px;
+        display: flex;
+        align-items: center;
+    }
+
+    #site-nav a {
+        min-block-size: 44px;
+        min-inline-size: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #song-streaming .service-icons {
+        gap: 4px;
+
+        a {
+            min-block-size: 44px;
+            min-inline-size: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
     }
 }
