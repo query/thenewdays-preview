@@ -41,6 +41,7 @@ body {
     margin-inline: auto;
     margin-block: 0 1em;
     overflow-wrap: break-word;
+    word-break: auto-phrase;
 }
 
 :lang(ja) {
