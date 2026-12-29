@@ -61,5 +61,5 @@ lyrics:
 streaming:
   apple_music: '1894521012'
   spotify: 0n5stTy6WMik9MtfgV0Lpy
-  youtube_music: vQJ9nSORS18
+  youtube_music: '-vOaU3Hcq8Q'
 ---
