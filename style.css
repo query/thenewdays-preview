@@ -26,9 +26,10 @@
 
     --sans-serif: 'Libre Franklin', sans-serif;
     --sans-serif-size-adjust: 0.53;
-    --icon-external: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M9 2h5v5h-2V5.41L7.7 9.71 6.29 8.3 10.59 4H9V2ZM3 4h4v2H4v6h6V9h2v4a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z'/%3E%3C/svg%3E");
-    --icon-caret-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1h10L6 7Z'/%3E%3C/svg%3E");
-    --icon-caret-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 12'%3E%3Cpath d='M1 1v10l6-5Z'/%3E%3C/svg%3E");
+    /* Icons from Font Awesome Free (CC BY 4.0) */
+    --icon-external: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M320 0C302 0 288 14 288 32C288 50 302 64 320 64H403L201 265C189 278 189 298 201 311C214 323 234 323 247 311L448 109V192C448 210 462 224 480 224C498 224 512 210 512 192V32C512 14 498 0 480 0H320ZM80 96C36 96 0 132 0 176V432C0 476 36 512 80 512H336C380 512 416 476 416 432V352C416 334 402 320 384 320C366 320 352 334 352 352V432C352 441 345 448 336 448H80C71 448 64 441 64 432V176C64 167 71 160 80 160H160C178 160 192 146 192 128C192 110 178 96 160 96H80Z'/%3E%3C/svg%3E");
+    --icon-caret-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 321 192'%3E%3Cpath d='M140 185C153 195 171 194 183 183L311 55C320 45 323 32 318 20C313 8 301 0 289 0H33C20 0 8 8 3 20C-2 32 1 46 10 55L138 183L140 185Z'/%3E%3C/svg%3E");
+    --icon-caret-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 322'%3E%3Cpath d='M184 141C195 153 194 172 182 184L54 312C45 321 31 324 19 319C7 314 0 302 0 289V33C0 20 7 8 19 3C31 -2 45 1 54 10L182 138L184 141Z'/%3E%3C/svg%3E");
 
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
@@ -336,11 +337,11 @@ a.capsule {
         &::after {
             content: '';
             display: block;
-            width: 0.65em;
-            height: 0.45em;
+            width: 0.47em;
+            height: 0.28em;
             position: absolute;
             inset-inline: 0;
-            inset-block-end: -0.15em;
+            inset-block-end: 0;
             margin-inline: auto;
             color: transparent;
             background-color: currentcolor;
@@ -515,10 +516,10 @@ h2#home-live-heading {
         &::after {
             content: '';
             display: inline-block;
-            width: 0.5em;
-            height: 0.75em;
+            width: 0.28em;
+            height: 0.47em;
             margin-inline-start: 0.233em;
-            vertical-align: -0.05em;
+            vertical-align: 0.04em;
             color: var(--muted);
             background-color: currentcolor;
             mask: var(--icon-caret-right) center / contain no-repeat;
